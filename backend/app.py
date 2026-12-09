@@ -370,7 +370,11 @@ def validate_cities():
     except Exception as e:
         print("Validation failed:", e)
         return jsonify({"error": "Validation failed"}), 504
-
+        
+@app.route('/.well-known/postureguard-verify.txt')
+def postureguard_verify():
+    return 'pg-verify-eHpjGrvv9NnEYAeof1sGLEKx7tFI6F6I', 200, {'Content-Type': 'text/plain'}
+    
 @app.route('/<path:path>')
 def serve_static(path):
     return send_from_directory('../frontend', path)
