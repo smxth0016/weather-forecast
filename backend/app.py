@@ -373,7 +373,7 @@ def validate_cities():
         
 @app.route('/.well-known/postureguard-verify.txt')
 def postureguard_verify():
-    return 'pg-verify-W2gKnnelO3bLSD6LUuVeAqMeWkt_PKaN', 200, {'Content-Type': 'text/plain'}
+    return 'pg-verify-griZUVAtzoMeFJECKcm10c7XCzknWEPT', 200, {'Content-Type': 'text/plain'}
     
 @app.route('/<path:path>')
 def serve_static(path):
